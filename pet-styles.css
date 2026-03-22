@@ -3,3 +3,19 @@ html{background-color:#FFBEEF;}
 .site-header{background-color: #fb88df;}
 
 .main-content{background-color:#EC91D8}
+
+h1{font-family: "pollen-web", serif;
+font-weight: 700;
+font-style: normal;}
+
+p,nav{font-family: "ff-angie-pro", serif;
+font-weight: 400;
+font-style: normal;}
+
+.article-reasons{font-family: "ff-angie-pro", serif;
+font-weight: 400;
+font-style: normal;}
+
+.site-footer{font-family: "ff-angie-pro", serif;
+font-weight: 400;
+font-style: normal;}

@@ -4,3 +4,7 @@ html{background-color: cadetblue;}
 
 .main-content{background-color: skyblue;}
 
+h1,h3{font-family: "squash-mn", sans-serif; font-weight: 400;}
+
+nav,p{font-family: "alegreya-sans-sc", sans-serif;
+font-weight: 400;}

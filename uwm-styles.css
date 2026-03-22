@@ -2,17 +2,37 @@ html{background-color: antiquewhite;}
 
 .site-header{background-color: #E0B7B7;}
 
-.wrapper{margin: 0 auto; max-width: 600px;
+.wrapper{margin: 0 auto; max-width: 600px; padding: 5px;
 }
 
-.article{background-color: #DC7F9B; margin: auto; }
+.About-UWM,.About-UWM-Content{padding-left: 5px; padding-right: 5px;}
 
-.academics{background-color: #F7A1C4;margin: 0 auto; max-width: 600px; padding: 5px;}
+.article{background-color: #DC7F9B; margin: auto; padding-top: 5px; padding-bottom: 5px;}
 
-.research{background-color: #F7A1C4;margin: 0 auto; max-width: 600px; padding: 5px;}
+.academics{background-color: #F7A1C4;margin:  auto; max-width: 600px; padding-left: 5px; padding-right: 5px;}
 
-.entrepreneurship{background-color: #F7A1C4;margin: 0 auto; max-width: 600px;padding: 5px;}
+.research{background-color: #F7A1C4;margin:  auto; max-width: 600px; padding: 5px;}
+
+.entrepreneurship{background-color: #F7A1C4;margin:  auto; max-width: 600px; padding-left: 5px; padding-right: 5px;}
 
 .about-mke {background-color: #94BFA7;}
 
 .site-footer{background-color: #55868C;}
+
+.address{border-top-style:solid;border-color: black;border-top-width: 3px; padding-top: 20px;}
+
+h1,h2{font-family: "futura-pt", sans-serif;
+font-weight: 700;
+font-style: normal;}
+
+nav,p{font-family: "roboto", sans-serif;
+font-weight: 400;
+font-style: normal;}
+
+h3{font-family: "roboto", sans-serif;
+font-weight: 700;
+font-style: normal;}
+
+address{font-family: "roboto", sans-serif;
+font-weight: 400;
+font-style: italic;}
